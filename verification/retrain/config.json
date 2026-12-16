@@ -1,0 +1,8 @@
+{
+  "model_type": "gin",
+  "input_dim": 34,
+  "hidden_dim": 128,
+  "num_layers": 3,
+  "dropout": 0.2,
+  "best_epoch": 10
+}

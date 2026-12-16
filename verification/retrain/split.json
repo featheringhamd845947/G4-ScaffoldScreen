@@ -1,0 +1,12 @@
+{
+  "sizes": {
+    "train": 866,
+    "valid": 186,
+    "test": 184
+  },
+  "scaffold_overlaps": {
+    "train_valid": 10,
+    "train_test": 6,
+    "valid_test": 1
+  }
+}

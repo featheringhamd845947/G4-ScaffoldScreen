@@ -1,0 +1,9 @@
+{
+  "valid_accuracy": 0.7795698924731183,
+  "threshold": 0.64,
+  "weights": {
+    "rf": 0.1,
+    "gin": 0.4,
+    "xgb": 0.5
+  }
+}

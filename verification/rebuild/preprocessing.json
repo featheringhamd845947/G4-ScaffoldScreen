@@ -1,0 +1,12 @@
+{
+  "positive_threshold": 15,
+  "positive_raw_rows_total": 1690,
+  "positive_rows_passing_threshold": 678,
+  "positive_rows_failing_threshold": 1012,
+  "positive_rows_with_parseable_delta_tm": 1690,
+  "positive_failures": 29,
+  "positive_unique": 618,
+  "background_failures": 0,
+  "background_unique": 2331,
+  "background_overlaps_removed": 262
+}
